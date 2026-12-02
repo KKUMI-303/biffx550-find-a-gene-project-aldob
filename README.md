@@ -30,8 +30,8 @@ I started with a protien that plays in key role in the breakdown of fructose in 
 
 ## Workflow
 
-| Step | Task | Tool | Output |
-|---|---|---|---|
+| Step | Task | Tool |
+|---|---|---|
 | 1 | Choose a starting protein | UniProt or NCBI Protein | 
 | 2 | Search for a candidate novel gene | tBLASTn against TSA | 
 | 3 | Retrieve and translate the ORF | GenBank record, ORF translation |
