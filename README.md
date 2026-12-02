@@ -68,6 +68,6 @@ OpenAI was used in the creation of the Final Report file
 
 ## References
 
+Wang G. The Network Basis for the Structural Thermostability and the Functional Thermoactivity of Aldolase B. Molecules. 2023 Feb 15;28(4):1850. doi: 10.3390/molecules28041850. PMID: 36838836; PMCID: PMC9959246.
 Altschul, Stephen F., et al. “Basic Local Alignment Search Tool.” Journal of Molecular Biology, vol. 215, no. 3, 1990, pp. 403–410. https://doi.org/10.1016/S0022-2836(05)80360-2.
-
 Li Z, Fan X, Gao F, Pan S, Ma X, Cheng H, Nakatsukasa H, Zhang W, Zhang D. Fructose metabolism and its roles in metabolic diseases, inflammatory diseases, and cancer. Mol Biomed. 2025 Jun 23;6(1):43. doi: 10.1186/s43556-025-00287-2. PMID: 40549205; PMCID: PMC12185857.
