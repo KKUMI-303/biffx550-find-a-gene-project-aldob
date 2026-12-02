@@ -1,4 +1,4 @@
-# [Novel protein name]: Find-a-Gene analysis in Thalia democratica
+# Aldolase B: Find-a-Gene analysis in Thalia democratica
 
 BIFX-550 Computational Functional Genomics, Hood College, Fall 2026
 Author: Kwesi Kumi (KKUMI-303)
