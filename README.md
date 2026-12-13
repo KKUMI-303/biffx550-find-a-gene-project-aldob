@@ -13,8 +13,8 @@ I started with a protien that plays in key role in the breakdown of fructose in 
 | Starting species | Homo sapiens |
 | Starting accession | NP_000026.2 |
 | Novel candidate | Fructose bisphosphate aldolase B-like |
-| Source organism | Thaliaceae democratica |
-| Source nucleotide record | GKHU01010109.1 |
+| Source organism | Salpa Thompsoni |
+| Source nucleotide record | GKOU01013279.1 |
 | Novelty evidence | BLASTp top hit in nr: Thalia democratica, 75.14% identity, E-value = 0.0 |
 
 ## Repository structure
@@ -40,6 +40,7 @@ I started with a protien that plays in key role in the breakdown of fructose in 
 | 6 | Phylogenetic tree | MEGA | 
 | 7 | Structure prediction and comparison | AlphaFold |
 | 8 | Discussion | `report/` |
+| 9 | Reproducibility | `scripts/` |
 
 
 ## Key results
@@ -50,7 +51,7 @@ The TBLASTn search with a limit by organism class of Thaliacea gave a tunicate a
 
 ### Alignment and phylogeny
 
-There was a conserved region that was observed between approximately 130-180aa position for all the clustered organisms. The phylogenetic t
+There was a conserved region that was observed between approximately 130-180aa position for all the clustered organisms. The phylogenetic tree supported the evolutionary relatedness of the selected aldolase-like proteins. The clustering of closely related organisms, particularly humans and orangutans, is consistent with established evolutionary relationships.
 
 ### Structure
 
@@ -58,9 +59,8 @@ There was a conserved region that was observed between approximately 130-180aa p
 
 ## Limitations and next steps
 
-There was a slight difference in amino acid length between the FASTA sequence of Salpa Thompsoni and Human aldolase B, hence it was difficult to identify the active sites such as K229 in the predicted model of the 3D structure on AlphaFold. Another limitation was unsusal misaligned sequences found in the MSA results. 
-Next steps would be to investigate organisms with misaligned sequences or replace them entirely. Another next step is using another 3D model prediction tool to further investigate if the predicted model had active sites similar to the human aldolase B model.
-
+One limitation was then unsusal misaligned sequences found in the MSA results. 
+Next steps would be to investigate organisms with misaligned sequences or replace them entirely. Another next step is using another 3D model prediction tool to further investigate if the predicted model had other active sites, similar to the human aldolase B model, which when mutated could affect the catalytic activity of the protein.
 
 ## Use of AI tools
 
