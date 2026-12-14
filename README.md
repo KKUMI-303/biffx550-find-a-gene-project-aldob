@@ -73,3 +73,13 @@ Wang G. The Network Basis for the Structural Thermostability and the Functional 
 Altschul, Stephen F., et al. “Basic Local Alignment Search Tool.” Journal of Molecular Biology, vol. 215, no. 3, 1990, pp. 403–410. https://doi.org/10.1016/S0022-2836(05)80360-2.
 
 Li Z, Fan X, Gao F, Pan S, Ma X, Cheng H, Nakatsukasa H, Zhang W, Zhang D. Fructose metabolism and its roles in metabolic diseases, inflammatory diseases, and cancer. Mol Biomed. 2025 Jun 23;6(1):43. doi: 10.1186/s43556-025-00287-2. PMID: 40549205; PMCID: PMC12185857.
+
+Sievers, F., Wilm, A., Dineen, D. et al. Fast, scalable generation of high‐quality protein multiple sequence alignments using Clustal Omega. Mol Syst Biol 7, MSB201175 (2011). https://doi.org/10.1038/msb.2011.75
+
+Tamura, K., Stecher, G., & Kumar, S. (2021). MEGA11: Molecular Evolutionary Genetics Analysis version 12. Molecular Biology and Evolution, 38(7), 3022–3027.
+
+Jumper, J., Evans, R., Pritzel, A., Green, T., Figurnov, M., Ronneberger, O., Tunyasuvunakool, K., Bates, R., Žídek, A., Potapenko, A., Bridgland, A., Meyer, C., Kohl, S. A. A., Ballard, A. J., Cowie, A., Romera-Paredes, B., Nikolov, S., Jain, R., Adler, J., ... Hassabis, D. (2021). Highly accurate protein structure prediction with AlphaFold. Nature, 596, 583–589.
+
+The UniProt Consortium , UniProt: the Universal Protein Knowledgebase in 2023, Nucleic Acids Research, Volume 51, Issue D1, 6 January 2023, Pages D523–D531, https://doi.org/10.1093/nar/gkac1052
+
+Rombel IT, Sykes KF, Rayner S, Johnston SA. ORF-FINDER: a vector for high-throughput gene identification. Gene. 2002 Jan 9;282(1-2):33-41. doi: 10.1016/s0378-1119(01)00819-8. PMID: 11814675
