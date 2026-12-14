@@ -87,5 +87,3 @@ Sequences used: Human_ALDOB.fasta and Salpa_thompsoni.fasta found in the data/ f
 |------------------------------------------|---------------------|
 | AlphaFold-predicted monomer (Top result) | 96                  |
 | Human aldolase B model                   | 96                  |
-
-Both AlphaFold-predicted monomer and the experimental human ALDOB structure contain **lysine at position 230 (K230)**, which indicates conservation of an important catalytic residue.
